@@ -1,1 +1,1 @@
-vllm/vllm-openai:v0.27.1
+vllm/vllm-openai:v0.35.0
